@@ -1,0 +1,2 @@
+Font chữ Powerpoint đẹp là khi nó thu hút được sự chú ý của những người tham gia buổi thuyết trình. Các font chữ đẹp có thể áp dụng cho nhiều bài Powerpoint khác nhau.
+[https://proskills.vn/cac-phong-chu-dep-trong-powerpoint/](https://proskills.vn/cac-phong-chu-dep-trong-powerpoint/)

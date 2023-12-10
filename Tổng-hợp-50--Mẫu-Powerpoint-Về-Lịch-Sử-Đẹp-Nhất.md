@@ -1,0 +1,2 @@
+Mẫu slide Powerpoint lịch sử Việt Nam được sử dụng trong các bài thuyết trình về lịch sử, truyền thống, văn hóa, danh nhân văn hóa, anh hùng dân tộc của Việt Nam. Vậy tải hình nền ở đâu chất lượng, rõ nét và ấn tượng? Câu trả lời có trong bài viết dưới đây của proskills
+[https://proskills.vn/mau-powerpoint-ve-lich-su/](https://proskills.vn/mau-powerpoint-ve-lich-su/)

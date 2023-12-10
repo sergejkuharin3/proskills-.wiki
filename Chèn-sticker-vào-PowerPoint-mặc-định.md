@@ -1,0 +1,4 @@
+PowerPoint trên cả hai nền tảng Mac và Windows đều có sẵn một bộ sticker cho bạn sử dụng. Thư viện sticker của PowerPoint cũng rất đa dạng về các chủ đề. Cách này rất nhanh gọn, bạn hãy áp dụng nếu không có nhiều thời gian.
+Bước 1: Bạn vào menu Insert (Chèn) trong PowerPoint, sau đó chọn Icon ở phần công cụ bên dưới. Bảng sticker sẽ hiển thị bên phải. Bạn có thể nhấp vào sticker để chọn, sau đó nhấp nút Insert (Chèn) ở bên dưới để chèn sticker đã chọn vào PowerPoint.
+Bước 2: Bạn nhấp vào sticker trên slide, sau đó nhấp vào Graphics Format (Định dạng đồ họa), sau đó chọn Graphics Fill để tô màu cho các sticker.
+[https://proskills.vn/cach-chen-sticker-vao-powerpoint/](https://proskills.vn/cach-chen-sticker-vao-powerpoint/)

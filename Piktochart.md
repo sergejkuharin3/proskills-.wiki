@@ -1,0 +1,2 @@
+Piktochart cho phép bạn tạo slide, poster, tờ rơi quảng cáo, báo cáo, đồ họa thông tin… Giao diện của Piktochart rất đơn giản, dễ hiểu và thực hiện. Trang web này cung cấp hướng dẫn từng bước cho từng danh mục slide, giúp người dùng dễ dàng sử dụng ngay từ lần đầu.
+[https://proskills.vn/trang-web-lam-powerpoint-dep/](https://proskills.vn/trang-web-lam-powerpoint-dep/)

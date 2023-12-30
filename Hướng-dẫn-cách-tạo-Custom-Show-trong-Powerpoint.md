@@ -1,0 +1,2 @@
+Nếu Bạn có 1 bản Powerpoint dài nhưng lại muốn hiển thị thành 1 slide, vậy thì Bạn phải tạo một Custom Show. Chúng sẽ cho phép Bạn tự trình chiếu một mini slideshow hoặc 1 liên kết cho một phần nào đó của Powerpoint chính. Vậy thì, ở bài viết này Proskills sẽ hướng dẫn bạn cách tạo Custom Show trong Powerpoint.
+[https://proskills.vn/huong-dan-cach-tao-custom-show-trong-powerpoint/](https://proskills.vn/huong-dan-cach-tao-custom-show-trong-powerpoint/)

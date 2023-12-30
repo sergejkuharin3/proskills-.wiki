@@ -1,0 +1,2 @@
+Một trong những cách tương tác với khán giả là chơi trò chơi. Bài này sẽ chia sẻ bạn file tải trò chơi lật hình trên Powerpoint (hay còn gọi là mở miếng ghép) miễn phí.
+[https://proskills.vn/tai-tro-choi-lat-hinh-tren-powerpoint/](https://proskills.vn/tai-tro-choi-lat-hinh-tren-powerpoint/)

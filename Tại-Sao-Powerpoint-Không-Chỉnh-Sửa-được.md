@@ -1,0 +1,2 @@
+Nếu bạn muốn chỉnh sửa một file PowerPoint chỉ đọc, bạn phải mở khóa nó trước. Trong bài viết này, chúng ta sẽ khám phá cách khóa và mở khóa file PowerPoint để chỉnh sửa với vài thao tác đơn giản.
+[https://proskills.vn/tai-sao-powerpoint-khong-chinh-sua-duoc/](https://proskills.vn/tai-sao-powerpoint-khong-chinh-sua-duoc/)
